@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="40" x2="560" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2A0F63" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22B8FF" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="220" y1="120" x2="420" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#1B083F"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="60" y="40" width="520" height="400" rx="28" fill="url(#bg)"/>
+
+  <g>
+    <path d="M320 115c62 30 104 26 104 26v112c0 65-44 114-104 132-60-18-104-67-104-132V141s42 4 104-26z" fill="url(#shield)"/>
+    <path d="M320 115c62 30 104 26 104 26v112c0 65-44 114-104 132-60-18-104-67-104-132V141s42 4 104-26z" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="6"/>
+  </g>
+
+  <path d="M285 250l24 24 50-60" stroke="#22B8FF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g opacity="0.9">
+    <rect x="160" y="360" width="320" height="20" rx="10" fill="#2A0F63" opacity="0.18"/>
+    <rect x="200" y="390" width="240" height="14" rx="7" fill="#2A0F63" opacity="0.12"/>
+  </g>
+</svg>
